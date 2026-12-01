@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luambano SokoFundi — Soko la Tanzania, Viwanja, Magari, Mifugo & Ufundi</title>
+  <meta name="description" content="Luambano SokoFundi — Jukwaa la Tanzania la kuuza na kununua viwanja, nyumba, mashamba, magari, mifugo, vifaa vya duka, kukodisha na kutafuta mafundi Tanzania Bara na Zanzibar." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <style>
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+    .font-display {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#F8F9F8] text-[#11181C] antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-lg bg-emerald-700 flex items-center justify-center text-white font-bold text-lg font-display">
+            L
+          </div>
+          <span class="font-display font-bold text-xl tracking-tight text-gray-900">
+            Luambano <span class="text-emerald-700">SokoFundi</span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+          <a href="#viwanja" class="hover:text-emerald-700 transition">Viwanja</a>
+          <a href="#magari" class="hover:text-emerald-700 transition">Magari</a>
+          <a href="#mifugo" class="hover:text-emerald-700 transition">Mifugo</a>
+          <a href="#mafundi" class="hover:text-emerald-700 transition">Mafundi</a>
+          <a href="#kodisha" class="hover:text-emerald-700 transition">Kodisha</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button class="hidden sm:inline-flex px-4 py-2 text-sm font-medium text-gray-700 hover:text-emerald-700 transition">
+            Ingia
+          </button>
+          <button class="inline-flex items-center px-4 py-2 rounded-lg bg-emerald-700 text-white text-sm font-semibold hover:bg-emerald-800 transition shadow-sm">
+            Tangaza Sasa
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-emerald-800 via-emerald-700 to-emerald-900 text-white">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="max-w-3xl">
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight tracking-tight">
+          Soko la Tanzania<br />
+          <span class="text-emerald-300">kwa kila kitu</span>
+        </h1>
+        <p class="mt-6 text-lg md:text-xl text-emerald-100 leading-relaxed max-w-2xl">
+          Tangaza viwanja, nyumba, magari, mifugo, vifaa vya duka. Kodisha mali. Tafuta mafundi. 
+          Wasiliana moja kwa moja kwa Simu, SMS au WhatsApp.
+        </p>
+
+        <!-- Search bar -->
+        <div class="mt-10 flex flex-col sm:flex-row gap-3 max-w-xl">
+          <input
+            type="text"
+            placeholder="Tafuta viwanja, magari, mifugo, mafundi..."
+            class="flex-1 px-5 py-3.5 rounded-xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-emerald-400 shadow-lg"
+          />
+          <button class="px-8 py-3.5 rounded-xl bg-white text-emerald-800 font-semibold hover:bg-emerald-50 transition shadow-lg">
+            Tafuta
+          </button>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-4 text-sm text-emerald-200">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Tanzania Bara
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Zanzibar
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Wasiliana moja kwa moja
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
+    <div class="text-center mb-12">
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">
+        Kategoria zetu
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        Chagua kile unachotafuta au tangaza sasa bila malipo.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Viwanja -->
+      <a href="#viwanja" class="group p-6 rounded-2xl border bg-emerald-50 border-emerald-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">🏠</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Viwanja & Nyumba
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Nunua au uza viwanja, nyumba na mashamba Tanzania Bara na Zanzibar.
+        </p>
+      </a>
+
+      <!-- Magari -->
+      <a href="#magari" class="group p-6 rounded-2xl border bg-blue-50 border-blue-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">🚗</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Magari
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Magari mapya na ya kutumika. Pata bei bora kutoka kwa wauzaji wa kuaminika.
+        </p>
+      </a>
+
+      <!-- Mifugo -->
+      <a href="#mifugo" class="group p-6 rounded-2xl border bg-amber-50 border-amber-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">🐄</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Mifugo
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Ng'ombe, mbuzi, kondoo, kuku na mifugo mingine. Bei za soko.
+        </p>
+      </a>
+
+      <!-- Mafundi -->
+      <a href="#mafundi" class="group p-6 rounded-2xl border bg-purple-50 border-purple-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">🔧</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Mafundi & Ufundi
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Tafuta fundi wa ujenzi, umeme, bomba, seramala na ufundi mbalimbali.
+        </p>
+      </a>
+
+      <!-- Kodisha -->
+      <a href="#kodisha" class="group p-6 rounded-2xl border bg-rose-50 border-rose-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">🔑</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Kukodisha
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Kodisha nyumba, vyumba, maduka, magari au vifaa kwa muda mfupi au mrefu.
+        </p>
+      </a>
+
+      <!-- Vifaa -->
+      <a href="#vifaa" class="group p-6 rounded-2xl border bg-cyan-50 border-cyan-200 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5">
+        <div class="text-4xl mb-4">📦</div>
+        <h3 class="font-display text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition">
+          Vifaa vya Duka
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Vifaa vya biashara, mashine, na bidhaa za jumla kwa bei ya jumla.
+        </p>
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-emerald-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+      <h2 class="font-display text-3xl md:text-4xl font-bold">
+        Una kitu cha kuuza au kukodisha?
+      </h2>
+      <p class="mt-4 text-emerald-100 text-lg max-w-2xl mx-auto">
+        Tangaza bure na ufikie maelfu ya wanunuzi Tanzania Bara na Zanzibar. 
+        Wasiliana moja kwa moja kwa Simu, SMS au WhatsApp.
+      </p>
+      <button class="mt-8 inline-flex items-center px-8 py-4 rounded-xl bg-white text-emerald-800 font-bold text-lg hover:bg-emerald-50 transition shadow-lg">
+        Tangaza Sasa — Bure
+      </button>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
+    <div class="text-center mb-12">
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">
+        Jinsi inavyofanya kazi
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="text-center">
+        <div class="w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-display font-bold text-xl mb-4">
+          1
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Tangaza</h3>
+        <p class="mt-2 text-gray-600 text-sm">
+          Andika maelezo, ongeza picha na bei. Chapisha tangazo lako bure.
+        </p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-display font-bold text-xl mb-4">
+          2
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Wasiliana</h3>
+        <p class="mt-2 text-gray-600 text-sm">
+          Wanunuzi wanakupigia simu, SMS au WhatsApp moja kwa moja.
+        </p>
+      </div>
+      <div class="text-center">
+        <div class="w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-display font-bold text-xl mb-4">
+          3
+        </div>
+        <h3 class="font-semibold text-lg text-gray-900">Kamilisha biashara</h3>
+        <p class="mt-2 text-gray-600 text-sm">
+          Kukutana, kuangalia na kufunga biashara kwa usalama.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold font-display">
+              L
+            </div>
+            <span class="font-display font-bold text-lg text-white">
+              Luambano SokoFundi
+            </span>
+          </div>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Jukwaa la Tanzania la kuuza na kununua viwanja, nyumba, magari, mifugo na kutafuta mafundi. Tanzania Bara na Zanzibar.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-white mb-3">Kategoria</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#viwanja" class="hover:text-emerald-400 transition">Viwanja & Nyumba</a></li>
+            <li><a href="#magari" class="hover:text-emerald-400 transition">Magari</a></li>
+            <li><a href="#mifugo" class="hover:text-emerald-400 transition">Mifugo</a></li>
+            <li><a href="#mafundi" class="hover:text-emerald-400 transition">Mafundi & Ufundi</a></li>
+            <li><a href="#kodisha" class="hover:text-emerald-400 transition">Kukodisha</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-white mb-3">Msaada</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-emerald-400 transition">Jinsi ya kutangaza</a></li>
+            <li><a href="#" class="hover:text-emerald-400 transition">Maswali ya kawaida</a></li>
+            <li><a href="#" class="hover:text-emerald-400 transition">Wasiliana nasi</a></li>
+            <li><a href="#" class="hover:text-emerald-400 transition">Sera ya faragha</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-white mb-3">Wasiliana</h3>
+          <ul class="space-y-2 text-sm">
+            <li>WhatsApp / Simu</li>
+            <li class="text-emerald-400">+255 XXX XXX XXX</li>
+            <li class="mt-3">Tanzania Bara & Zanzibar</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-gray-800 text-center text-sm text-gray-500">
+        © 2026 Luambano SokoFundi. Haki zote zimehifadhiwa.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
